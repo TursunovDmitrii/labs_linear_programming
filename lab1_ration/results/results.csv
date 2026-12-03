@@ -1,0 +1,451 @@
+table,row_id,param,value
+model,size,variables,30
+model,size,rows,72
+model,size,nonzeros,380
+model,solver,name,"HiGHS 1.8.0 (scipy.optimize.linprog, method='highs')"
+model,solver,status,0
+model,solver,status_text,optimal (оптимум найден)
+model,solver,message,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+model,solver,iterations,25
+model,solver,wall_time_s,0.002565900096669793
+model,solver,z_star,4916.075920703882
+model,solver,z_per_head,47.72889243401827
+solution,haylage|ostrich,feed,haylage
+solution,haylage|ostrich,feed_name,Сенаж
+solution,haylage|ostrich,kg_dm_per_day_total,14.3005
+solution,haylage|ostrich,kg_dm_per_head_day,0.7945
+solution,haylage|ostrich,cost_rub_per_day,136.1407
+solution,compound|ostrich,feed,compound
+solution,compound|ostrich,feed_name,Комбикорм
+solution,compound|ostrich,kg_dm_per_day_total,11.7402
+solution,compound|ostrich,kg_dm_per_head_day,0.6522
+solution,compound|ostrich,cost_rub_per_day,323.2087
+solution,silage|ostrich,feed,silage
+solution,silage|ostrich,feed_name,Силос кукурузный
+solution,silage|ostrich,kg_dm_per_day_total,11.528
+solution,silage|ostrich,kg_dm_per_head_day,0.6404
+solution,silage|ostrich,cost_rub_per_day,85.8838
+solution,hay_alfalfa|ostrich,feed,hay_alfalfa
+solution,hay_alfalfa|ostrich,feed_name,Сено люцерновое
+solution,hay_alfalfa|ostrich,kg_dm_per_day_total,5.7505
+solution,hay_alfalfa|ostrich,kg_dm_per_head_day,0.3195
+solution,hay_alfalfa|ostrich,cost_rub_per_day,84.1301
+solution,fishmeal|ostrich,feed,fishmeal
+solution,fishmeal|ostrich,feed_name,Рыбная мука
+solution,fishmeal|ostrich,kg_dm_per_day_total,2.348
+solution,fishmeal|ostrich,kg_dm_per_head_day,0.1304
+solution,fishmeal|ostrich,cost_rub_per_day,232.9967
+solution,hay_grass|ostrich,feed,hay_grass
+solution,hay_grass|ostrich,feed_name,Сено злаковое
+solution,hay_grass|ostrich,kg_dm_per_day_total,1.2936
+solution,hay_grass|ostrich,kg_dm_per_head_day,0.0719
+solution,hay_grass|ostrich,cost_rub_per_day,14.5532
+solution,haylage|primate,feed,haylage
+solution,haylage|primate,feed_name,Сенаж
+solution,haylage|primate,kg_dm_per_day_total,42.0603
+solution,haylage|primate,kg_dm_per_head_day,0.701
+solution,haylage|primate,cost_rub_per_day,400.4142
+solution,compound|primate,feed,compound
+solution,compound|primate,feed_name,Комбикорм
+solution,compound|primate,kg_dm_per_day_total,16.2741
+solution,compound|primate,kg_dm_per_head_day,0.2712
+solution,compound|primate,cost_rub_per_day,448.0255
+solution,hay_grass|primate,feed,hay_grass
+solution,hay_grass|primate,feed_name,Сено злаковое
+solution,hay_grass|primate,kg_dm_per_day_total,10.4421
+solution,hay_grass|primate,kg_dm_per_head_day,0.174
+solution,hay_grass|primate,cost_rub_per_day,117.4737
+solution,fishmeal|primate,feed,fishmeal
+solution,fishmeal|primate,feed_name,Рыбная мука
+solution,fishmeal|primate,kg_dm_per_day_total,2.1876
+solution,fishmeal|primate,kg_dm_per_head_day,0.0365
+solution,fishmeal|primate,cost_rub_per_day,217.0756
+solution,meal|primate,feed,meal
+solution,meal|primate,feed_name,Жмых подсолнечный
+solution,meal|primate,kg_dm_per_day_total,1.9559
+solution,meal|primate,kg_dm_per_head_day,0.0326
+solution,meal|primate,cost_rub_per_day,61.7681
+solution,silage|zebra,feed,silage
+solution,silage|zebra,feed_name,Силос кукурузный
+solution,silage|zebra,kg_dm_per_day_total,98.472
+solution,silage|zebra,kg_dm_per_head_day,3.9389
+solution,silage|zebra,cost_rub_per_day,733.6162
+solution,hay_grass|zebra,feed,hay_grass
+solution,hay_grass|zebra,feed_name,Сено злаковое
+solution,hay_grass|zebra,kg_dm_per_day_total,65.1314
+solution,hay_grass|zebra,kg_dm_per_head_day,2.6053
+solution,hay_grass|zebra,cost_rub_per_day,732.7285
+solution,haylage|zebra,feed,haylage
+solution,haylage|zebra,feed_name,Сенаж
+solution,haylage|zebra,kg_dm_per_day_total,45.3663
+solution,haylage|zebra,kg_dm_per_head_day,1.8147
+solution,haylage|zebra,cost_rub_per_day,431.8873
+solution,meal|zebra,feed,meal
+solution,meal|zebra,feed_name,Жмых подсолнечный
+solution,meal|zebra,kg_dm_per_day_total,24.1004
+solution,meal|zebra,kg_dm_per_head_day,0.964
+solution,meal|zebra,cost_rub_per_day,761.0905
+solution,hay_alfalfa|zebra,feed,hay_alfalfa
+solution,hay_alfalfa|zebra,feed_name,Сено люцерновое
+solution,hay_alfalfa|zebra,kg_dm_per_day_total,7.7495
+solution,hay_alfalfa|zebra,kg_dm_per_head_day,0.31
+solution,hay_alfalfa|zebra,cost_rub_per_day,113.3749
+solution,beet|zebra,feed,beet
+solution,beet|zebra,feed_name,Свёкла кормовая
+solution,beet|zebra,kg_dm_per_day_total,1.9235
+solution,beet|zebra,kg_dm_per_head_day,0.0769
+solution,beet|zebra,cost_rub_per_day,16.3884
+solution,compound|zebra,feed,compound
+solution,compound|zebra,feed_name,Комбикорм
+solution,compound|zebra,kg_dm_per_day_total,0.1932
+solution,compound|zebra,kg_dm_per_head_day,0.0077
+solution,compound|zebra,cost_rub_per_day,5.3199
+nutrient,ostrich|Обменная энергия,species,ostrich
+nutrient,ostrich|Обменная энергия,nutrient,Обменная энергия
+nutrient,ostrich|Обменная энергия,unit,МДж
+nutrient,ostrich|Обменная энергия,norm,504.0
+nutrient,ostrich|Обменная энергия,actual,504.0
+nutrient,ostrich|Обменная энергия,ratio,1.0
+nutrient,ostrich|Обменная энергия,surplus,0.0
+nutrient,ostrich|Сырой протеин,species,ostrich
+nutrient,ostrich|Сырой протеин,nutrient,Сырой протеин
+nutrient,ostrich|Сырой протеин,unit,г
+nutrient,ostrich|Сырой протеин,norm,6300.0
+nutrient,ostrich|Сырой протеин,actual,7054.8461
+nutrient,ostrich|Сырой протеин,ratio,1.1198
+nutrient,ostrich|Сырой протеин,surplus,754.8461
+nutrient,ostrich|Сырая клетчатка,species,ostrich
+nutrient,ostrich|Сырая клетчатка,nutrient,Сырая клетчатка
+nutrient,ostrich|Сырая клетчатка,unit,г
+nutrient,ostrich|Сырая клетчатка,norm,9000.0
+nutrient,ostrich|Сырая клетчатка,actual,9000.0
+nutrient,ostrich|Сырая клетчатка,ratio,1.0
+nutrient,ostrich|Сырая клетчатка,surplus,-0.0
+nutrient,ostrich|Кальций,species,ostrich
+nutrient,ostrich|Кальций,nutrient,Кальций
+nutrient,ostrich|Кальций,unit,г
+nutrient,ostrich|Кальций,norm,360.0
+nutrient,ostrich|Кальций,actual,360.0
+nutrient,ostrich|Кальций,ratio,1.0
+nutrient,ostrich|Кальций,surplus,0.0
+nutrient,ostrich|Фосфор,species,ostrich
+nutrient,ostrich|Фосфор,nutrient,Фосфор
+nutrient,ostrich|Фосфор,unit,г
+nutrient,ostrich|Фосфор,norm,216.0
+nutrient,ostrich|Фосфор,actual,221.0732
+nutrient,ostrich|Фосфор,ratio,1.0235
+nutrient,ostrich|Фосфор,surplus,5.0732
+nutrient,primate|Обменная энергия,species,primate
+nutrient,primate|Обменная энергия,nutrient,Обменная энергия
+nutrient,primate|Обменная энергия,unit,МДж
+nutrient,primate|Обменная энергия,norm,720.0
+nutrient,primate|Обменная энергия,actual,762.5229
+nutrient,primate|Обменная энергия,ratio,1.0591
+nutrient,primate|Обменная энергия,surplus,42.5229
+nutrient,primate|Сырой протеин,species,primate
+nutrient,primate|Сырой протеин,nutrient,Сырой протеин
+nutrient,primate|Сырой протеин,unit,г
+nutrient,primate|Сырой протеин,norm,10800.0
+nutrient,primate|Сырой протеин,actual,10800.0
+nutrient,primate|Сырой протеин,ratio,1.0
+nutrient,primate|Сырой протеин,surplus,0.0
+nutrient,primate|Сырая клетчатка,species,primate
+nutrient,primate|Сырая клетчатка,nutrient,Сырая клетчатка
+nutrient,primate|Сырая клетчатка,unit,г
+nutrient,primate|Сырая клетчатка,norm,15000.0
+nutrient,primate|Сырая клетчатка,actual,15000.0
+nutrient,primate|Сырая клетчатка,ratio,1.0
+nutrient,primate|Сырая клетчатка,surplus,-0.0
+nutrient,primate|Кальций,species,primate
+nutrient,primate|Кальций,nutrient,Кальций
+nutrient,primate|Кальций,unit,г
+nutrient,primate|Кальций,norm,480.0
+nutrient,primate|Кальций,actual,480.0
+nutrient,primate|Кальций,ratio,1.0
+nutrient,primate|Кальций,surplus,0.0
+nutrient,primate|Фосфор,species,primate
+nutrient,primate|Фосфор,nutrient,Фосфор
+nutrient,primate|Фосфор,unit,г
+nutrient,primate|Фосфор,norm,300.0
+nutrient,primate|Фосфор,actual,325.4025
+nutrient,primate|Фосфор,ratio,1.0847
+nutrient,primate|Фосфор,surplus,25.4025
+nutrient,zebra|Обменная энергия,species,zebra
+nutrient,zebra|Обменная энергия,nutrient,Обменная энергия
+nutrient,zebra|Обменная энергия,unit,МДж
+nutrient,zebra|Обменная энергия,norm,2375.0
+nutrient,zebra|Обменная энергия,actual,2375.0
+nutrient,zebra|Обменная энергия,ratio,1.0
+nutrient,zebra|Обменная энергия,surplus,-0.0
+nutrient,zebra|Сырой протеин,species,zebra
+nutrient,zebra|Сырой протеин,nutrient,Сырой протеин
+nutrient,zebra|Сырой протеин,unit,г
+nutrient,zebra|Сырой протеин,norm,22500.0
+nutrient,zebra|Сырой протеин,actual,28813.0698
+nutrient,zebra|Сырой протеин,ratio,1.2806
+nutrient,zebra|Сырой протеин,surplus,6313.0698
+nutrient,zebra|Сырая клетчатка,species,zebra
+nutrient,zebra|Сырая клетчатка,nutrient,Сырая клетчатка
+nutrient,zebra|Сырая клетчатка,unit,г
+nutrient,zebra|Сырая клетчатка,norm,55000.0
+nutrient,zebra|Сырая клетчатка,actual,57405.3672
+nutrient,zebra|Сырая клетчатка,ratio,1.0437
+nutrient,zebra|Сырая клетчатка,surplus,2405.3672
+nutrient,zebra|Кальций,species,zebra
+nutrient,zebra|Кальций,nutrient,Кальций
+nutrient,zebra|Кальций,unit,г
+nutrient,zebra|Кальций,norm,1125.0
+nutrient,zebra|Кальций,actual,1125.0
+nutrient,zebra|Кальций,ratio,1.0
+nutrient,zebra|Кальций,surplus,0.0
+nutrient,zebra|Фосфор,species,zebra
+nutrient,zebra|Фосфор,nutrient,Фосфор
+nutrient,zebra|Фосфор,unit,г
+nutrient,zebra|Фосфор,norm,750.0
+nutrient,zebra|Фосфор,actual,750.0
+nutrient,zebra|Фосфор,ratio,1.0
+nutrient,zebra|Фосфор,surplus,0.0
+shadow,R1 Обменная энергия · ostrich,name,R1 Обменная энергия · ostrich
+shadow,R1 Обменная энергия · ostrich,group,R1
+shadow,R1 Обменная энергия · ostrich,kind,>=
+shadow,R1 Обменная энергия · ostrich,rhs,504.0
+shadow,R1 Обменная энергия · ostrich,y,0.9364
+shadow,R1 Обменная энергия · ostrich,b_min_valid,499.6154
+shadow,R1 Обменная энергия · ostrich,b_max_valid,524.838
+shadow,R1 Обменная энергия · ostrich,unit,МДж
+shadow,R1 Сырая клетчатка · ostrich,name,R1 Сырая клетчатка · ostrich
+shadow,R1 Сырая клетчатка · ostrich,group,R1
+shadow,R1 Сырая клетчатка · ostrich,kind,>=
+shadow,R1 Сырая клетчатка · ostrich,rhs,9000.0
+shadow,R1 Сырая клетчатка · ostrich,y,0.0317
+shadow,R1 Сырая клетчатка · ostrich,b_min_valid,
+shadow,R1 Сырая клетчатка · ostrich,b_max_valid,
+shadow,R1 Сырая клетчатка · ostrich,unit,г
+shadow,R1 Кальций · ostrich,name,R1 Кальций · ostrich
+shadow,R1 Кальций · ostrich,group,R1
+shadow,R1 Кальций · ostrich,kind,>=
+shadow,R1 Кальций · ostrich,rhs,360.0
+shadow,R1 Кальций · ostrich,y,0.3671
+shadow,R1 Кальций · ostrich,b_min_valid,
+shadow,R1 Кальций · ostrich,b_max_valid,
+shadow,R1 Кальций · ostrich,unit,г
+shadow,R1 Сырой протеин · primate,name,R1 Сырой протеин · primate
+shadow,R1 Сырой протеин · primate,group,R1
+shadow,R1 Сырой протеин · primate,kind,>=
+shadow,R1 Сырой протеин · primate,rhs,10800.0
+shadow,R1 Сырой протеин · primate,y,0.0032
+shadow,R1 Сырой протеин · primate,b_min_valid,
+shadow,R1 Сырой протеин · primate,b_max_valid,
+shadow,R1 Сырой протеин · primate,unit,г
+shadow,R1 Сырая клетчатка · primate,name,R1 Сырая клетчатка · primate
+shadow,R1 Сырая клетчатка · primate,group,R1
+shadow,R1 Сырая клетчатка · primate,kind,>=
+shadow,R1 Сырая клетчатка · primate,rhs,15000.0
+shadow,R1 Сырая клетчатка · primate,y,0.0755
+shadow,R1 Сырая клетчатка · primate,b_min_valid,
+shadow,R1 Сырая клетчатка · primate,b_max_valid,
+shadow,R1 Сырая клетчатка · primate,unit,г
+shadow,R1 Кальций · primate,name,R1 Кальций · primate
+shadow,R1 Кальций · primate,group,R1
+shadow,R1 Кальций · primate,kind,>=
+shadow,R1 Кальций · primate,rhs,480.0
+shadow,R1 Кальций · primate,y,0.16
+shadow,R1 Кальций · primate,b_min_valid,
+shadow,R1 Кальций · primate,b_max_valid,
+shadow,R1 Кальций · primate,unit,г
+shadow,R1 Обменная энергия · zebra,name,R1 Обменная энергия · zebra
+shadow,R1 Обменная энергия · zebra,group,R1
+shadow,R1 Обменная энергия · zebra,kind,>=
+shadow,R1 Обменная энергия · zebra,rhs,2375.0
+shadow,R1 Обменная энергия · zebra,y,0.7257
+shadow,R1 Обменная энергия · zebra,b_min_valid,2368.0045
+shadow,R1 Обменная энергия · zebra,b_max_valid,2418.5519
+shadow,R1 Обменная энергия · zebra,unit,МДж
+shadow,R1 Кальций · zebra,name,R1 Кальций · zebra
+shadow,R1 Кальций · zebra,group,R1
+shadow,R1 Кальций · zebra,kind,>=
+shadow,R1 Кальций · zebra,rhs,1125.0
+shadow,R1 Кальций · zebra,y,0.2938
+shadow,R1 Кальций · zebra,b_min_valid,
+shadow,R1 Кальций · zebra,b_max_valid,
+shadow,R1 Кальций · zebra,unit,г
+shadow,R1 Фосфор · zebra,name,R1 Фосфор · zebra
+shadow,R1 Фосфор · zebra,group,R1
+shadow,R1 Фосфор · zebra,kind,>=
+shadow,R1 Фосфор · zebra,rhs,750.0
+shadow,R1 Фосфор · zebra,y,1.0971
+shadow,R1 Фосфор · zebra,b_min_valid,712.1901
+shadow,R1 Фосфор · zebra,b_max_valid,751.0612
+shadow,R1 Фосфор · zebra,unit,г
+shadow,R6 поставка hay_alfalfa,name,R6 поставка hay_alfalfa
+shadow,R6 поставка hay_alfalfa,group,R6
+shadow,R6 поставка hay_alfalfa,kind,<=
+shadow,R6 поставка hay_alfalfa,rhs,13.5
+shadow,R6 поставка hay_alfalfa,y,-0.4967
+shadow,R6 поставка hay_alfalfa,b_min_valid,12.3027
+shadow,R6 поставка hay_alfalfa,b_max_valid,13.8229
+shadow,R6 поставка hay_alfalfa,unit,кг СВ
+shadow,R6 поставка silage,name,R6 поставка silage
+shadow,R6 поставка silage,group,R6
+shadow,R6 поставка silage,kind,<=
+shadow,R6 поставка silage,rhs,110.0
+shadow,R6 поставка silage,y,-0.7995
+shadow,R6 поставка silage,b_min_valid,98.4588
+shadow,R6 поставка silage,b_max_valid,113.1371
+shadow,R6 поставка silage,unit,кг СВ
+diversity_price,R4 разнообразие «грубые» · ostrich,name,R4 разнообразие «грубые» · ostrich
+diversity_price,R4 разнообразие «грубые» · ostrich,y,2.3875
+diversity_price,R4 разнообразие «грубые» · ostrich,dm_species,46.9609
+diversity_price,R4 разнообразие «грубые» · ostrich,cost_per_pp,1.1212
+diversity_price,R4 разнообразие «животные корма» · ostrich,name,R4 разнообразие «животные корма» · ostrich
+diversity_price,R4 разнообразие «животные корма» · ostrich,y,85.754
+diversity_price,R4 разнообразие «животные корма» · ostrich,dm_species,46.9609
+diversity_price,R4 разнообразие «животные корма» · ostrich,cost_per_pp,40.2709
+diversity_price,R4 разнообразие «концентраты» · ostrich,name,R4 разнообразие «концентраты» · ostrich
+diversity_price,R4 разнообразие «концентраты» · ostrich,y,19.284
+diversity_price,R4 разнообразие «концентраты» · ostrich,dm_species,46.9609
+diversity_price,R4 разнообразие «концентраты» · ostrich,cost_per_pp,9.0559
+diversity_price,R4 разнообразие «животные корма» · primate,name,R4 разнообразие «животные корма» · primate
+diversity_price,R4 разнообразие «животные корма» · primate,y,103.7817
+diversity_price,R4 разнообразие «животные корма» · primate,dm_species,72.92
+diversity_price,R4 разнообразие «животные корма» · primate,cost_per_pp,75.6777
+diversity_price,R4 разнообразие «концентраты» · primate,name,R4 разнообразие «концентраты» · primate
+diversity_price,R4 разнообразие «концентраты» · primate,y,31.0583
+diversity_price,R4 разнообразие «концентраты» · primate,dm_species,72.92
+diversity_price,R4 разнообразие «концентраты» · primate,cost_per_pp,22.6478
+diversity_price,R4 разнообразие «грубые» · zebra,name,R4 разнообразие «грубые» · zebra
+diversity_price,R4 разнообразие «грубые» · zebra,y,3.9849
+diversity_price,R4 разнообразие «грубые» · zebra,dm_species,242.9363
+diversity_price,R4 разнообразие «грубые» · zebra,cost_per_pp,9.6808
+diversity_price,R4 разнообразие «концентраты» · zebra,name,R4 разнообразие «концентраты» · zebra
+diversity_price,R4 разнообразие «концентраты» · zebra,y,11.3817
+diversity_price,R4 разнообразие «концентраты» · zebra,dm_species,242.9363
+diversity_price,R4 разнообразие «концентраты» · zebra,cost_per_pp,27.6504
+zero_variable,"x[fishmeal,zebra]",var,"x[fishmeal,zebra]"
+zero_variable,"x[fishmeal,zebra]",price,99.23
+zero_variable,"x[fishmeal,zebra]",reduced_cost,52.29673919927233
+zero_variable,"x[potato,primate]",var,"x[potato,primate]"
+zero_variable,"x[potato,primate]",price,24.81
+zero_variable,"x[potato,primate]",reduced_cost,32.27619183144232
+zero_variable,"x[carrot,primate]",var,"x[carrot,primate]"
+zero_variable,"x[carrot,primate]",price,19.88
+zero_variable,"x[carrot,primate]",reduced_cost,23.006651143178665
+zero_variable,"x[potato,ostrich]",var,"x[potato,ostrich]"
+zero_variable,"x[potato,ostrich]",price,24.81
+zero_variable,"x[potato,ostrich]",reduced_cost,20.122180533256447
+zero_variable,"x[carrot,ostrich]",var,"x[carrot,ostrich]"
+zero_variable,"x[carrot,ostrich]",price,19.88
+zero_variable,"x[carrot,ostrich]",reduced_cost,14.514755152579413
+zero_variable,"x[potato,zebra]",var,"x[potato,zebra]"
+zero_variable,"x[potato,zebra]",price,24.81
+zero_variable,"x[potato,zebra]",reduced_cost,14.373408132346874
+zero_variable,"x[beet,primate]",var,"x[beet,primate]"
+zero_variable,"x[beet,primate]",price,8.52
+zero_variable,"x[beet,primate]",reduced_cost,10.961102248751127
+zero_variable,"x[carrot,zebra]",var,"x[carrot,zebra]"
+zero_variable,"x[carrot,zebra]",price,19.88
+zero_variable,"x[carrot,zebra]",reduced_cost,9.209825436338628
+zero_variable,"x[beet,ostrich]",var,"x[beet,ostrich]"
+zero_variable,"x[beet,ostrich]",price,8.52
+zero_variable,"x[beet,ostrich]",reduced_cost,3.5517132183691817
+zero_variable,"x[hay_alfalfa,primate]",var,"x[hay_alfalfa,primate]"
+zero_variable,"x[hay_alfalfa,primate]",price,14.63
+zero_variable,"x[hay_alfalfa,primate]",reduced_cost,3.204414619665437
+zero_variable,"x[meal,ostrich]",var,"x[meal,ostrich]"
+zero_variable,"x[meal,ostrich]",price,31.58
+zero_variable,"x[meal,ostrich]",reduced_cost,3.0460881279419354
+zero_variable,"x[silage,primate]",var,"x[silage,primate]"
+zero_variable,"x[silage,primate]",price,7.45
+zero_variable,"x[silage,primate]",reduced_cost,1.1150765377717153
+scenario,base,sid,base
+scenario,base,title,Базовый
+scenario,base,description,Исходные данные варианта
+scenario,base,status,0
+scenario,base,status_text,optimal (оптимум найден)
+scenario,base,z,4916.075920703882
+scenario,base,delta_z,0.0
+scenario,base,delta_pct,0.0
+scenario,base,linear_prediction,0.0
+scenario,base,feeds_used,beet; compound; fishmeal; hay_alfalfa; hay_grass; haylage; meal; silage
+scenario,base,cost_by_species,ostrich=876.9132344057007; primate=1244.7571349460345; zebra=2794.405551352148
+scenario,base,kg_by_feed,beet=1.9235173682072715; carrot=0.0; compound=28.207555357121514; fishmeal=4.535647993491243; hay_alfalfa=13.5; hay_grass=76.86715262311904; haylage=101.72711296577805; meal=26.056321118010427; potato=0.0; silage=110.0
+scenario,base,dm_by_species,ostrich=46.96094234897017; primate=72.92002920142447; zebra=242.93633587533293
+scenario,base,elastic_total,
+scenario,base,conflicts,
+scenario,deficit_supply,sid,deficit_supply
+scenario,deficit_supply,title,Дефицитный (ресурс)
+scenario,deficit_supply,description,Поставка силоса кукурузного уменьшена на 20%
+scenario,deficit_supply,status,0
+scenario,deficit_supply,status_text,optimal (оптимум найден)
+scenario,deficit_supply,z,4935.647297569182
+scenario,deficit_supply,delta_z,19.571376865300408
+scenario,deficit_supply,delta_pct,0.3981097359151074
+scenario,deficit_supply,linear_prediction,17.58890448191479
+scenario,deficit_supply,feeds_used,beet; compound; fishmeal; hay_alfalfa; hay_grass; haylage; meal; silage
+scenario,deficit_supply,cost_by_species,ostrich=876.9132344057009; primate=1244.7571349460345; zebra=2813.9769282174466
+scenario,deficit_supply,kg_by_feed,beet=9.0; carrot=0.0; compound=30.62377034982494; fishmeal=4.535647993491243; hay_alfalfa=9.508311559758855; hay_grass=80.96628337807364; haylage=116.86551496341237; meal=23.67592023021151; potato=0.0; silage=88.0
+scenario,deficit_supply,dm_by_species,ostrich=46.96094234897017; primate=72.92002920142447; zebra=243.2944769243779
+scenario,deficit_supply,elastic_total,
+scenario,deficit_supply,conflicts,
+scenario,deficit_demand,sid,deficit_demand
+scenario,deficit_demand,title,Дефицитный (спрос)
+scenario,deficit_demand,description,Поголовье всех видов увеличено на 20%
+scenario,deficit_demand,status,0
+scenario,deficit_demand,status_text,optimal (оптимум найден)
+scenario,deficit_demand,z,5918.981410054688
+scenario,deficit_demand,delta_z,1002.9054893508064
+scenario,deficit_demand,delta_pct,20.40052890817054
+scenario,deficit_demand,linear_prediction,1002.1450438388292
+scenario,deficit_demand,feeds_used,beet; compound; fishmeal; hay_alfalfa; hay_grass; haylage; meal; silage
+scenario,deficit_demand,cost_by_species,ostrich=1052.2958812868405; primate=1493.7085619352415; zebra=3372.976966832606
+scenario,deficit_demand,kg_by_feed,beet=9.0; carrot=0.0; compound=36.40860188130631; fishmeal=5.44277759218949; hay_alfalfa=11.968850519669207; hay_grass=96.60671396401597; haylage=137.65071907266696; meal=28.753043667499455; potato=0.0; silage=110.0
+scenario,deficit_demand,dm_by_species,ostrich=56.3531308187642; primate=87.50403504170937; zebra=291.97354083687384
+scenario,deficit_demand,elastic_total,
+scenario,deficit_demand,conflicts,
+scenario,stress,sid,stress
+scenario,stress,title,Стрессовый
+scenario,stress,description,Поголовье +30% одновременно с поставкой люцерны -30%
+scenario,stress,status,0
+scenario,stress,status_text,optimal (оптимум найден)
+scenario,stress,z,6519.6929561428315
+scenario,stress,delta_z,1603.6170354389496
+scenario,stress,delta_pct,32.61985903605297
+scenario,stress,linear_prediction,1505.2289985824511
+scenario,stress,feeds_used,beet; compound; fishmeal; hay_alfalfa; hay_grass; haylage; meal; silage
+scenario,stress,cost_by_species,ostrich=1146.4485098702178; primate=1632.7894859165592; zebra=3740.4549603560554
+scenario,stress,kg_by_feed,beet=9.0; carrot=0.0; compound=49.27690303524877; fishmeal=6.257224443385108; hay_alfalfa=9.45; hay_grass=120.0; haylage=140.0; meal=26.122923814608264; potato=0.0; silage=110.0
+scenario,stress,dm_by_species,ostrich=61.13470339875754; primate=93.6; zebra=315.3723478944846
+scenario,stress,elastic_total,
+scenario,stress,conflicts,
+scenario,stress_hard,sid,stress_hard
+scenario,stress_hard,title,Проверка статуса (infeasible)
+scenario,stress_hard,description,Поголовье +60% одновременно с поставкой люцерны -40%
+scenario,stress_hard,status,2
+scenario,stress_hard,status_text,infeasible (допустимого плана нет)
+scenario,stress_hard,z,
+scenario,stress_hard,delta_z,
+scenario,stress_hard,delta_pct,
+scenario,stress_hard,linear_prediction,3009.117041948764
+scenario,stress_hard,feeds_used,
+scenario,stress_hard,cost_by_species,
+scenario,stress_hard,kg_by_feed,
+scenario,stress_hard,dm_by_species,
+scenario,stress_hard,elastic_total,0.4192696280532522
+scenario,stress_hard,conflicts,"('R1 Сырая клетчатка · zebra', 6046.79589859945); ('R1 Кальций · zebra', 22.056024660847914); ('R6 поставка hay_grass', 7.977972564251038); ('R6 поставка haylage', 38.054742118476156)"
+verification,checks,passed,True
+verification,checks,nonnegativity_ok,True
+verification,checks,rows_ok,True
+verification,checks,max_violation,1.8189894035458565e-12
+verification,checks,z_recomputed,4916.075920703883
+verification,checks,z_solver,4916.075920703882
+verification,checks,z_abs_diff,9.094947017729282e-13
+verification,checks,dual_feasible,True
+verification,checks,dual_signs_ok,True
+verification,checks,max_dual_violation,1.7763568394002505e-15
+verification,checks,complementarity_ok,True
+verification,checks,complementarity_max,3.300175665872463e-13
+verification,checks,strong_duality_ok,True
+verification,checks,dual_objective,4916.075920703883
+verification,checks,duality_gap,9.094947017729282e-13
+verification,checks,reduced_costs_ok,True
+verification,checks,max_reduced_cost_violation,1.4210854715202004e-14

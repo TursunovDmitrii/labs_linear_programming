@@ -1,0 +1,7 @@
+== HiGHS, базовый сценарий ==
+переменных: 30, строк: 72
+статус: 0 (optimal (оптимум найден))
+итераций симплекса: 25
+время: 0.0026 с
+
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
